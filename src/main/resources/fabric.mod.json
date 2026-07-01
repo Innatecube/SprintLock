@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "alwayssprint",
+  "version": "${version}",
+  "name": "Sprint Lock",
+  "icon": "assets/alwayssprint/icon.png",
+  "description": "Makes Toggle Sprint a permanent player preference that is never reset or disabled.",
+  "authors": ["InnateCube"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.alwayssprint.AlwaysSprintClient"],
+    "modmenu": ["com.alwayssprint.AlwaysSprintModMenu"]
+  },
+  "mixins": ["alwayssprint.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2",
+    "java": ">=25"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
